@@ -1,73 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ML in 3D</title>
-<meta name="description" content="Machine learning ideas you can turn, zoom and step through in 3D.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
-<style>
-*,*::before,*::after{box-sizing:border-box}
-:root{--bg:#f4f5f9;--surface:#fff;--surface-2:#eceef5;--text:#11152a;--muted:#5a6280;--border:#dde1eb;--accent:#4338ca;--accent-2:#0d9488;--accent-soft:#e2e3fb;--pos:#f97316;--neg:#3b82f6;
-  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--sans:'IBM Plex Sans',-apple-system,'Segoe UI',Roboto,sans-serif;--mono:'JetBrains Mono',Consolas,monospace;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#0a0d16;--surface:#121726;--surface-2:#1a2034;--text:#e8ebf5;--muted:#9aa3bd;--border:#262e46;--accent:#8f97ff;--accent-2:#2dd4bf;--accent-soft:#252a55;color-scheme:dark}}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--sans)}
-.shell{max-width:1040px;margin:0 auto;padding:22px 20px 60px}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{font:800 20px var(--display);color:var(--text);text-decoration:none}.brand span{color:var(--accent)}
-.topbar nav{display:flex;gap:18px;flex-wrap:wrap}.topbar nav a{color:var(--muted);text-decoration:none;font-weight:500}.topbar nav a:hover{color:var(--accent)}
-h1{font:800 clamp(30px,5vw,52px)/1.05 var(--display);margin:42px 0 10px;letter-spacing:-.025em}
-.lede{color:var(--muted);max-width:40rem;margin:0 0 30px;font-size:17.5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.art{background:radial-gradient(120% 90% at 30% 10%,var(--accent-soft),var(--surface-2));aspect-ratio:16/9;display:grid;place-items:center}
-.art svg{width:86%;height:auto}
-.body{padding:16px 20px 20px}
-.body b{font:800 22px/1.2 var(--display);display:block}
-.body p{margin:6px 0 12px;color:var(--muted);font-size:15px}
-.go{font:600 14px var(--sans);color:var(--accent)}
-footer{margin-top:44px;color:var(--muted);font-size:13.5px}footer a{color:var(--accent)}
-</style>
+<link rel="canonical" href="https://ylnhari.github.io/learn/#3d">
+<script>location.replace("https://ylnhari.github.io/learn/" + location.search + (location.hash || "#3d"));</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://ylnhari.github.io/learn/#3d"></noscript>
 </head>
-<body>
-<div class="shell">
-  <header class="topbar">
-    <a class="brand" href="./">ylnhari<span>/ml-3d</span></a>
-    <nav aria-label="Site">
-      <a href="https://ylnhari.github.io/ml-scratchpad/">ML Scratchpad</a>
-      <a href="https://ylnhari.github.io/system-design/">System Design</a>
-      <a href="https://ylnhari.github.io/blog/">Blog</a>
-      <a href="https://github.com/ylnhari/ml-3d">GitHub</a>
-    </nav>
-  </header>
-
-  <h1>Machine learning in 3D</h1>
-  <p class="lede">Models you can turn, zoom into and step through, one part at a time.</p>
-
-  <div class="grid">
-    <a class="card" href="transformer/">
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 320 170" fill="none">
-          <g opacity=".35" stroke="currentColor" style="color:var(--muted)"><path d="M20 120 L160 160 L300 120 L160 80 Z"/></g>
-          <g>
-            <rect x="60" y="62" width="16" height="58" rx="3" fill="var(--pos)"/><rect x="88" y="84" width="16" height="40" rx="3" fill="var(--neg)" opacity=".75"/>
-            <rect x="116" y="48" width="16" height="80" rx="3" fill="var(--pos)"/><rect x="144" y="92" width="16" height="40" rx="3" fill="var(--neg)" opacity=".75"/>
-            <rect x="172" y="70" width="16" height="66" rx="3" fill="var(--pos)"/><rect x="200" y="96" width="16" height="36" rx="3" fill="var(--neg)" opacity=".75"/>
-            <rect x="228" y="40" width="16" height="88" rx="3" fill="#eab308"/>
-          </g>
-          <path d="M20 120 L160 160 L300 120" stroke="var(--accent)" stroke-width="2" opacity=".6"/>
-        </svg>
-      </div>
-      <div class="body">
-        <b>The Transformer in 3D</b>
-        <p>A tiny model, end to end: from words to the next word. Watch it play, or stop at any part and look inside.</p>
-        <span class="go">Open →</span>
-      </div>
-    </a>
-  </div>
-
-</div>
-</body>
+<body><p>This page has moved to <a href="https://ylnhari.github.io/learn/#3d">Learn</a>.</p></body>
 </html>

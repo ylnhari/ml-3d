@@ -1,3 +1,5 @@
+> **Moved** to https://ylnhari.github.io/learn/ (repository `ylnhari/learn`). Pages here redirect.
+
 # ML in 3D
 
 Machine learning ideas you can turn, zoom into and step through in 3D.
